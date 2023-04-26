@@ -1,0 +1,3 @@
+# Nuxt + Directus Stack
+* Wie funktioniert die Pipeline? local dev, build, deployment...
+* Workflow im Alltag
